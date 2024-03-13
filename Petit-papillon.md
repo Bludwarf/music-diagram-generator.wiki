@@ -60,7 +60,7 @@ Le tempo oscille environ entre 105 et 108 BPM.
 
 ## Progression
 
-La progression Tone.js :
+La progression [Tone.js](https://tonejs.github.io/) :
 
 ```typescript
 Tone.Transport.progress
@@ -81,9 +81,25 @@ Tone.Transport.loopEnd = sampleDuration.toSeconds()
 
 ## Position
 
-Les mesures, battements et double-croches sont 0-indexées sur Time.js mais 1-indexées sur Ableton Live.
+Les mesures, battements et double-croches sont 0-indexées sur Tone.js mais 1-indexées sur Ableton Live.
 
-Exemple : `0:0:0` dans Time.js correspond à `1:1:1` dans Ableton Live (affiché `1`)
+Exemple : `0:0:0` dans Tone.js correspond à `1:1:1` dans Ableton Live (affiché `1`)
 
 Comme le sample n'est pas calé précisément sur la grille, il faut utiliser des indications de synchro (comme les WrapMarkers d'Ableton Live), pour connaître la correspondance entre temps en secondes du sample et position dans le morceau.
 
+## WrapMarker
+
+Exemple de WrapMarkers dans un projet Ableton Live :
+
+```xml
+<WarpMarkers>
+	<WarpMarker Id="4" SecTime="0.157256235827664376" BeatTime="0" />
+	<WarpMarker Id="55" SecTime="10.77809523809524" BeatTime="16" />
+	<WarpMarker Id="56" SecTime="10.915396825396826" BeatTime="16.210729634948386" />
+	<!-- ... --->
+	<WarpMarker Id="102" SecTime="172.81659863945578" BeatTime="268.21072963494839" />
+	<WarpMarker Id="103" SecTime="172.8359798398526" BeatTime="268.24197963494839" />
+</WarpMarkers>
+```
+
+- [ ] Conversion BeatTime d'Ableton Live en BarsBeatsSixteenth de Tone.js
