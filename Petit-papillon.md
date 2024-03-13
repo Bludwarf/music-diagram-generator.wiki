@@ -11,9 +11,9 @@ Il faut donc que le lecteur démarre dès le début du sample, mais qu'on n'affi
 
 - [ ] Que peut-on afficher quand on est avant le "1:1:1" ?
 
-## Fin
+## Durée et fin
 
-Le sample dure 3m 28,0s. Il finit plus tard que la structure.
+Le sample dure 3m 28,0s (soit 208s). Il finit plus tard que la structure.
 
 ## Structure
 
@@ -75,8 +75,14 @@ Elle correspond à l'avancement dans le morceau en pourcentage.
 Pour avoir cette progression, on doit spécifier les lignes suivantes :
 
 ```typescript
-Tone.Transport.loopStart = "0:0"
+Tone.Transport.loopStart = 0
 Tone.Transport.loopEnd = sampleDuration.toSeconds()
+```
+
+Pour synchroniser le sample avec le transport :
+
+```typescript
+player.sync().start(0)
 ```
 
 ## Position
@@ -89,16 +95,19 @@ Comme le sample n'est pas calé précisément sur la grille, il faut utiliser de
 
 ## WrapMarker
 
-Exemple de WrapMarkers dans un projet Ableton Live :
+Exemple de WrapMarkers sur ce morceau dans Ableton Live :
 
 ```xml
 <WarpMarkers>
-	<WarpMarker Id="4" SecTime="0.157256235827664376" BeatTime="0" />
-	<WarpMarker Id="55" SecTime="10.77809523809524" BeatTime="16" />
-	<WarpMarker Id="56" SecTime="10.915396825396826" BeatTime="16.210729634948386" />
-	<!-- ... --->
-	<WarpMarker Id="102" SecTime="172.81659863945578" BeatTime="268.21072963494839" />
-	<WarpMarker Id="103" SecTime="172.8359798398526" BeatTime="268.24197963494839" />
+	<WarpMarker Id="4" SecTime="0" BeatTime="-1.1762159715284715" />
+	<WarpMarker Id="7" SecTime="0.647458333333333358" BeatTime="0" />
+	<WarpMarker Id="147" SecTime="2.5494791666666665" BeatTime="4" />
+	<WarpMarker Id="148" SecTime="4.5332291666666666" BeatTime="8" />
+	<WarpMarker Id="149" SecTime="6.4147291666666666" BeatTime="12" />
+	<WarpMarker Id="78" SecTime="8.4474583333333335" BeatTime="16" />
+	<WarpMarker Id="144" SecTime="195.61702083333333" BeatTime="356.32361076423575" />
+	<WarpMarker Id="145" SecTime="197.82550000000001" BeatTime="360.32361076423575" />
+	<WarpMarker Id="146" SecTime="197.84312565104167" BeatTime="360.35486076423575" />
 </WarpMarkers>
 ```
 
