@@ -115,4 +115,9 @@ On n'a pas toujours de WarpMarker sur la fin du sample. On peut le déduire en f
 
 ![image](https://github.com/Bludwarf/music-diagram-generator/assets/6860189/11ef0b85-b75b-4e49-9e59-c71fa6ec6a3f)
 
+Dans ce morceau la fin se situe à :
+
+- BeatTime : 383,... (95.3.2+)
+- SecTime : 208.283 (3:28:273)
+
 - [ ] Conversion BeatTime d'Ableton Live en BarsBeatsSixteenth de Tone.js
