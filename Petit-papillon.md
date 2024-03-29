@@ -120,4 +120,9 @@ Dans ce morceau la fin se situe à :
 - BeatTime : 383,... (95.3.2+)
 - SecTime : 208.283 (3:28:273)
 
+Alors que le dernier WarpMarker se situe à :
+
+- BeatTime : 365,... (91.1.2+)
+- SecTime : 197.825 (3:17:825)
+
 - [ ] Conversion BeatTime d'Ableton Live en BarsBeatsSixteenth de Tone.js
