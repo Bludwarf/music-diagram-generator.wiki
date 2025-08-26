@@ -1,5 +1,5 @@
 - https://tonejs.github.io/Midi/
-- https://github.com/imagicbell/piano-app
+- https://imagicbell.github.io/posts/2019-6-15-piano-app -> https://github.com/imagicbell/piano-app
 - https://opensheetmusicdisplay.org/
 
 Design clavier :
