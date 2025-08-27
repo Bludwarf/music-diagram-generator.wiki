@@ -1,5 +1,7 @@
 - https://tonejs.github.io/Midi/
-- https://imagicbell.github.io/posts/2019-6-15-piano-app -> https://github.com/imagicbell/piano-app
+- https://imagicbell.github.io/posts/2019-6-15-piano-app
+  - https://github.com/imagicbell/piano-app
+  - Jouer une note : https://github.com/imagicbell/piano-app/blob/master/src/features/midiplayer/index.js#L227
 - https://opensheetmusicdisplay.org/
 - https://github.com/Bludwarf/music-diagram-generator/pull/61
 
