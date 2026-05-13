@@ -56,6 +56,17 @@
 
 # Patterns
 
+    I	Intro           | Gm | Cm | Gm | Cm |
+    I'	Intro'          | Gm | Cm | Gm | Gm |
+    C	Couplet         | Gm | Cm | Gbm | Dm |
+    R	Refrain         | Eb | Bb | F | F |
+    R'	Refrain (fin)   | Eb | Bb | Dm | Dm |
+    Sb	Solo (base)     | Gm | Gm | Gm | Gm |
+    S	Solo (accords)  | Gm | Gm | Gm | Gm | Dm | Dm | Dm | Dm | Cm | Cm | Cm | Cm | Dm | Dm | D | D |
+    F	Fin             | Gm |
+
+# Patterns titrés
+
 ## `I` Intro
 
 ```ascii chords
