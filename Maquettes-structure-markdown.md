@@ -177,7 +177,7 @@
 | 4      | Bombarde      | I       |
 | 4      | Bombarde      | I       |
 
-# Structure en tableau allégée
+# Structure en tableau patterns
 
 | Partie | Section       | Patterns |
 |-------:|:--------------|:---------|
@@ -222,3 +222,28 @@
     - Couplet : C C C
     - Refrain : R R R Rp
     - Bombarde : I I I I
+
+# Structure arborescente sans répétition
+
+- Intro
+    - D'nB : I I I Ip
+- 1
+    - Couplet : C C C
+    - Refrain : R R R Rp
+    - Bombarde : I I I I
+- 2
+    - Couplet
+    - Refrain
+    - Bombarde
+- Solo
+    - D'nB : Sb Sb Sb Sb
+    - Solo basse : S
+    - D'nB
+- 3
+    - Couplet (rap)
+    - Refrain
+    - Bombarde
+- 4
+    - Couplet
+    - Refrain
+    - Bombarde
