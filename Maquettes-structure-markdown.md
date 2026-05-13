@@ -177,26 +177,26 @@
 | 4      | Bombarde      | I       |
 | 4      | Bombarde      | I       |
 
-# Structure en tableau allegée
+# Structure en tableau allégée
 
-| Partie | Section       | Patterns    |
-|-------:|:--------------|:------------|
-|  Intro | D'nB          | I I I Ip    |
-|      1 | Couplet       | C C C       |
-|        | Refrain       | R R R Rp    |
-|        | Bombarde      | I I I I     |
-|      2 | Couplet       | C C C       |
-|        | Refrain       | R R R Rp    |
-|        | Bombarde      | I I I I     |
-|   Solo | D'nB          | Sb Sb Sb Sb |
-|        | Solo basse    | S           |
-|        | D'nB          | Sb Sb Sb Sb |
-|      3 | Couplet (rap) | C C C       |
-|        | Refrain       | R R R Rp    |
-|        | Bombarde      | I I I I     |
-|      4 | Couplet       | C C C       |
-|        | Refrain       | R R R Rp    |
-|        | Bombarde      | I I I I     |
+| Partie | Section       | Patterns |
+|-------:|:--------------|:---------|
+|  Intro | D'nB          | I x 3 Ip |
+|      1 | Couplet       | C x 3    |
+|        | Refrain       | R x 3 Rp |
+|        | Bombarde      | I x 4    |
+|      2 | Couplet       |          |
+|        | Refrain       |          |
+|        | Bombarde      |          |
+|   Solo | D'nB          | Sb x 4   |
+|        | Solo basse    | S        |
+|        | D'nB          |          |
+|      3 | Couplet (rap) |          |
+|        | Refrain       |          |
+|        | Bombarde      |          |
+|      4 | Couplet       |          |
+|        | Refrain       |          |
+|        | Bombarde      |          |
 
 # Structure arborescente
 
