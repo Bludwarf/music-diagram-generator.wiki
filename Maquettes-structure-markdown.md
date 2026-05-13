@@ -247,3 +247,28 @@
     - Couplet
     - Refrain
     - Bombarde
+
+# Structure arborescente sans répétition avec code
+
+- Intro
+    - D'nB : `I I I Ip`
+- 1
+    - Couplet : `C C C`
+    - Refrain : `R R R Rp`
+    - Bombarde : `I I I I`
+- 2
+    - Couplet
+    - Refrain
+    - Bombarde
+- Solo
+    - D'nB : `Sb Sb Sb Sb`
+    - Solo basse : `S`
+    - D'nB
+- 3
+    - Couplet (rap)
+    - Refrain
+    - Bombarde
+- 4
+    - Couplet
+    - Refrain
+    - Bombarde
