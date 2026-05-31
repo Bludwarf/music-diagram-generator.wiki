@@ -65,6 +65,38 @@
     S	Solo (accords)  | Gm | Gm | Gm | Gm | Dm | Dm | Dm | Dm | Cm | Cm | Cm | Cm | Dm | Dm | D | D |
     F	Fin             | Gm |
 
+# Patterns multilignes
+
+```
+I   Intro           | Gm | Cm | Gm  | Cm |
+I'  Intro'          | Gm | Cm | Gm  | Gm |
+C   Couplet         | Gm | Cm | Gbm | Dm |
+R   Refrain         | Eb | Bb | F   | F  |
+R'  Refrain (fin)   | Eb | Bb | Dm  | Dm |
+Sb  Solo (base)     | Gm | Gm | Gm  | Gm |
+S   Solo (accords)  | Gm | Gm | Gm  | Gm |
+                    | Dm | Dm | Dm  | Dm |
+                    | Cm | Cm | Cm  | Cm |
+                    | Dm | Dm | D   | D  |
+F   Fin             | Gm |
+```
+
+# Patterns en tableau
+
+| I. | Nom            | m1 | m2 | m3  | m4 |
+|----|----------------|----|----|-----|----|
+| I  | Intro          | Gm | Cm | Gm  | Cm |
+| I' | Intro'         | Gm | Cm | Gm  | Gm |
+| C  | Couplet        | Gm | Cm | Gbm | Dm |
+| R  | Refrain        | Eb | Bb | F   | F  |
+| R' | Refrain (fin)  | Eb | Bb | Dm  | Dm |
+| Sb | Solo (base)    | Gm | Gm | Gm  | Gm |
+| S  | Solo (accords) | Gm | Gm | Gm  | Gm |
+|    |                | Dm | Dm | Dm  | Dm |
+|    |                | Cm | Cm | Cm  | Cm |
+|    |                | Dm | Dm | D   | D  |
+| F  | Fin            | Gm |
+
 # Patterns titrés
 
 ## `I` Intro
@@ -263,6 +295,38 @@
 - Solo
     - D'nB : `Sb Sb Sb Sb`
     - Solo basse : `S`
+    - D'nB
+- 3
+    - Couplet (rap)
+    - Refrain
+    - Bombarde
+- 4
+    - Couplet
+    - Refrain
+    - Bombarde
+
+# Structure arborescente sans répétition + patterns
+
+- Intro
+    - D'nB : I I I I'
+        - I  : Intro  : | Gm | Cm | Gm  | Cm |
+        - I' : Intro' : | Gm | Cm | Gm  | Gm |
+- 1
+    - Couplet : C C C
+        - C : Couplet : | Gm | Cm | Gbm | Dm |
+    - Refrain : R R R Rf
+        - R  : Refrain       : | Eb | Bb | F  | F  |
+        - Rf : Refrain (fin) : | Eb | Bb | Dm | Dm |
+    - Bombarde : I I I I
+- 2
+    - Couplet
+    - Refrain
+    - Bombarde
+- Solo
+    - D'nB : Sb Sb Sb Sb
+        - Sb : Solo (base) : | Gm | Gm | Gm  | Gm |
+    - Solo basse : S
+        - S : Solo (accords) :  Gm | Gm | Gm | Gm | Dm | Dm | Dm | Dm | Cm | Cm | Cm | Cm | Dm | Dm | D | D |
     - D'nB
 - 3
     - Couplet (rap)
